@@ -1,0 +1,12 @@
+{
+    "addons":  {
+                   "{da8bfe89-138c-412e-82c3-d663bc95d4e1}":  {
+                                                                  "updates":  [
+                                                                                  {
+                                                                                      "version":  "1.3.2",
+                                                                                      "update_link":  "https://github.com/renvyl/aternos-lite-releases/releases/download/v1.3.2/Aternos-Lite.xpi"
+                                                                                  }
+                                                                              ]
+                                                              }
+               }
+}
